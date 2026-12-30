@@ -1,0 +1,18 @@
+[project]
+name = "iccmw-financial-report-generator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "pandas>=3.1.2",
+    "playwright>=1.66.1",
+    "stripe>=17.2.0",
+]
+
+[project.scripts]
+iccmw-financial-report-generator = "iccmw_financial_report_generator:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"

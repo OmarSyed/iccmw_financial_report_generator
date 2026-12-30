@@ -1,0 +1,5 @@
+import paypal
+
+PAYPAL_CLIENT_ID = 'ATdVtRzlhltg-vcGtqEZYvy4lHFddrMTM1inIv-uocJNU-jPAQlOc3RGIDBlCwZjYbB51DnKWwtKBBKH'
+PAYPAL_SECRET_KEY = 'EJIabMNh8qqBTQk2UOLorqDRDYpdHryfjBHd29rcfNSNfzIusLIuSR_IPQeicUHOZpXHolvJPagDRrq-'
+
